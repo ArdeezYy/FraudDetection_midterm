@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ardik/SURAT BENCI/SMT 6/MATKUL/DeepLearning/UTS/mlruns/675095479969361210/models/m-a5d30ee637d149e593a1c660b678a6c0/artifacts
+creation_timestamp: 1778404787319
+experiment_id: '675095479969361210'
+last_updated_timestamp: 1778404800452
+model_id: m-a5d30ee637d149e593a1c660b678a6c0
+model_type: null
+name: model
+source_run_id: f4aeaf0e8e9149959fd8ce8a66616722
+status: 2
+status_message: null

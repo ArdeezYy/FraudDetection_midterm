@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ardik/SURAT BENCI/SMT 6/MATKUL/DeepLearning/UTS/mlruns/675095479969361210/6bff533028ed4828991a744bde98838c/artifacts
+end_time: 1778403184076
+entry_point_name: ''
+experiment_id: '675095479969361210'
+lifecycle_stage: active
+run_id: 6bff533028ed4828991a744bde98838c
+run_name: final_pytorch_tabular_mlp
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778403148322
+status: 3
+tags: []
+user_id: ardik

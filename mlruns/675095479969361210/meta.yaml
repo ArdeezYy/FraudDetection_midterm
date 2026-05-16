@@ -1,0 +1,8 @@
+artifact_location: file:///C:/Users/ardik/SURAT BENCI/SMT 6/MATKUL/DeepLearning/UTS/mlruns/675095479969361210
+creation_time: 1778403147679
+experiment_id: '675095479969361210'
+last_update_time: 1778403147679
+lifecycle_stage: active
+name: uts-fraud-detection-pytorch
+trace_location: null
+workspace: default
